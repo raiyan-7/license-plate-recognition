@@ -2,7 +2,7 @@
 ╔══════════════════════════════════════════════════════════════════╗
 ║        LICENSE PLATE INTELLIGENCE SYSTEM v4.0                  ║
 ║        Fast Automatic Number Plate Recognition                 ║
-║        Developer: tubakhxn                                     ║
+║        Developer: Raiyanzaid                                 ║
 ╚══════════════════════════════════════════════════════════════════╝
 
 """
@@ -38,7 +38,7 @@ colorama_init(autoreset=True)
 BANNER = f"""
 {Fore.GREEN}╔══════════════════════════════════════════════════════════════════╗
 ║     LICENSE PLATE INTELLIGENCE SYSTEM   v4.0                  ║
-║     Real Plate Detector  |  Fast ANPR  |  tubakhxn             ║
+║     Real Plate Detector  |  Fast ANPR  |  Raiyanzaid            ║
 ╚══════════════════════════════════════════════════════════════════╝{Style.RESET_ALL}"""
 
 PLATE_MODEL_FILENAME = "license_plate_detector.pt"
@@ -253,7 +253,7 @@ class ANPRGui:
     def __init__(self, dw=1280, dh=720):
         self.dw=dw; self.dh=dh
         self.root=tk.Tk()
-        self.root.title("ANPR Intelligence System v4.0 — tubakhxn")
+        self.root.title("ANPR Intelligence System v4.0 — Riayanzaid")
         self.root.configure(bg="#0a0f08")
         self._stopped=False; self._paused=False
         self._q: deque=deque(maxlen=2); self._lock=threading.Lock()
@@ -264,7 +264,7 @@ class ANPRGui:
         tk.Label(hdr,text="◈  ANPR INTELLIGENCE SYSTEM  v4.0  ◈  Real Plate Detector",
                  bg="#0a0f08",fg="#39ff14",
                  font=("Consolas",12,"bold")).pack(side=tk.LEFT,padx=12,pady=6)
-        tk.Label(hdr,text="tubakhxn",bg="#0a0f08",fg="#ff00ff",
+        tk.Label(hdr,text="Riayanzaid",bg="#0a0f08",fg="#ff00ff",
                  font=("Consolas",10)).pack(side=tk.RIGHT,padx=12)
 
         self.canvas=tk.Canvas(self.root,width=dw,height=dh,
