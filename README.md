@@ -54,14 +54,27 @@ https://en.wikipedia.org/wiki/Computer_vision
 
 ## How to Run
 
-1. Clone the repository
-2. Create and activate a virtual environment
-3. Run the project with a traffic video:
 
-    python "License Plate Intelligence System.py" test.mp4
+1. Install Python 3.10
+2. Clone the repository:
+
+    git clone https://github.com/raiyan-7/license-plate-recognition.git
+    cd license-plate-recognition
+
+3. Create and activate a virtual environment:
+
+    py -3.10 -m venv venv
+    venv\Scripts\activate
+
+4. Install the libraries:
+
+    pip install -r requirements.txt
+
+5. Run with your own traffic video:
+
+    python "License Plate Intelligence System.py" your_video.mp4
 
 Results are saved in the `output_anpr` folder.
-
 # License
 
 MIT License
